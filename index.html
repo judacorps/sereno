@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sereno · Cocina de temporada · Menú</title>
+<meta name="description" content="Menú degustación de siete tiempos con producto del norte y carta de barra. Sereno, cocina de temporada.">
+<meta name="theme-color" content="#0F1A2B">
+<link rel="icon" href="img/simbolo_claro.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0F1A2B;--tinta:#22324A;--escarcha:#EEF1F3;--plata:#A7B1BC;--vela:#C6A15B;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noche) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22320%22%3E%3Cpath%20d%3D%22M40%2053Q40.7%2059.3%2047%2060Q40.7%2060.7%2040%2067Q39.3%2060.7%2033%2060Q39.3%2059.3%2040%2053Z%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%220.35%22%2F%3E%3Cpath%20d%3D%22M210%2026Q210.4%2029.6%20214%2030Q210.4%2030.4%20210%2034Q209.6%2030.4%20206%2030Q209.6%2029.6%20210%2026Z%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%220.3%22%2F%3E%3Cpath%20d%3D%22M280%20164Q280.6%20169.4%20286%20170Q280.6%20170.6%20280%20176Q279.4%20170.6%20274%20170Q279.4%20169.4%20280%20164Z%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%220.25%22%2F%3E%3Cpath%20d%3D%22M120%20227Q120.3%20229.7%20123%20230Q120.3%20230.3%20120%20233Q119.7%20230.3%20117%20230Q119.7%20229.7%20120%20227Z%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%220.35%22%2F%3E%3Cpath%20d%3D%22M60%20285Q60.5%20289.5%2065%20290Q60.5%20290.5%2060%20295Q59.5%20290.5%2055%20290Q59.5%20289.5%2060%20285Z%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%220.2%22%2F%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22120%22%20r%3D%221.2%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%22.4%22%2F%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%22260%22%20r%3D%221%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%22.4%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22170%22%20r%3D%221%22%20fill%3D%22%23A7B1BC%22%20opacity%3D%22.35%22%2F%3E%3C%2Fsvg%3E") 0 0/320px;color:var(--escarcha);font:300 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:540px;margin:0 auto}
+.hero{text-align:center;padding:64px 24px 40px;background:radial-gradient(120% 70% at 50% 0%,rgba(198,161,91,.13),transparent 60%)}
+.hero .logo{width:min(250px,62vw);height:auto;display:block;margin:0 auto}
+.claim{font:italic 400 28px/1.2 var(--serif);margin:26px 0 8px}
+.kicker{font:400 10.5px/1.4 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--vela);margin:0}
+.tabs{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:6px;padding:12px 10px;background:rgba(15,26,43,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(198,161,91,.22)}
+.tabs a{font:400 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--plata);text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid transparent;transition:.25s}
+.tabs a.on,.tabs a:hover{color:var(--escarcha);border-color:rgba(198,161,91,.8)}
+section{padding:52px 26px;scroll-margin-top:54px}
+h2{font:italic 400 44px/1.05 var(--serif);text-align:center;margin:10px 0 6px}
+.sub{text-align:center;color:var(--plata);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0}
+.tiempos{list-style:none;padding:0;margin:40px 0 0;position:relative}
+.tiempos::before{content:"";position:absolute;left:21px;top:10px;bottom:30px;width:1px;background:linear-gradient(var(--vela),rgba(198,161,91,.12))}
+.tiempos li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding-bottom:28px}
+.num{font:italic 500 17px/1 var(--serif);color:var(--vela);text-align:center;background:var(--noche);position:relative;padding:6px 0;height:max-content}
+.nombre{font:400 28px/1.05 var(--serif);margin:0}
+.desc{margin:6px 0 0;color:var(--plata);font-size:13.5px;line-height:1.65}
+.precio{text-align:center;margin-top:12px;padding-top:30px;border-top:1px solid rgba(198,161,91,.25)}
+.monto{font:400 52px/1 var(--serif)}
+.maridaje{list-style:none;padding:0;margin:26px 0 0}
+.maridaje li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(167,177,188,.15);font:italic 400 19px/1.3 var(--serif)}
+.p{font:400 12px/1.9 var(--sans);letter-spacing:.12em;color:var(--vela);white-space:nowrap}
+.nota{font-size:12px;color:var(--plata);text-align:center;margin:22px 0 0;font-style:italic}
+#barra{background:rgba(34,50,74,.55)}
+.grupo{margin-top:38px}
+.linea{display:flex;align-items:center;gap:14px}
+.linea::after{content:"";flex:1;height:1px;background:rgba(198,161,91,.3)}
+.item{padding:14px 0 0}
+.fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.n{font:italic 400 23px/1.2 var(--serif)}
+.d{margin:2px 0 0;color:var(--plata);font-size:13px}
+#reservar{text-align:center}
+#reservar .sim{width:66px;height:auto}
+.info{margin:18px 0 0;color:var(--plata)}
+details{margin:30px auto 0;max-width:340px}
+summary{list-style:none;cursor:pointer;display:inline-block;font:500 11px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--escarcha);border:1px solid var(--vela);border-radius:999px;padding:18px 30px;transition:.25s}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open] summary{background:var(--vela);color:var(--noche)}
+details p{color:var(--plata);font-size:13.5px;margin:18px 0 0}
+footer{text-align:center;padding:40px 24px 56px;border-top:1px solid rgba(198,161,91,.18)}
+footer img{width:180px;height:auto;opacity:.9}
+footer p{margin:14px 0 0;font-size:11px;letter-spacing:.2em;color:var(--plata)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero" id="inicio">
+    <img class="logo" src="img/logo_v_claro.svg" alt="Sereno · Cocina de temporada" width="250" height="250">
+    <p class="claim">El norte, sin prisa.</p>
+    <p class="kicker">Miércoles a domingo · 19:00 a 23:00</p>
+  </header>
+  <nav class="tabs" aria-label="Secciones del menú"><a href="#degustacion" class="on">Degustación</a><a href="#barra">Barra</a><a href="#reservar">Reservar</a></nav>
+  <main>
+    <section id="degustacion">
+      <p class="kicker" style="text-align:center">Siete tiempos · Otoño · Invierno</p>
+      <h2>Menú degustación</h2>
+      <ol class="tiempos">
+      <li><span class="num">I</span><div><h3 class="nombre">Escarcha</h3><p class="desc">Granizado de manzana verde, pepino y sotol, sal de chile pasado</p></div></li>
+      <li><span class="num">II</span><div><h3 class="nombre">Huerto</h3><p class="desc">Betabel asado, queso menonita ahumado, nuez garapiñada y vinagreta de sidra</p></div></li>
+      <li><span class="num">III</span><div><h3 class="nombre">Río</h3><p class="desc">Trucha de la sierra curada en sal, leche de nuez, manzana y aceite de cilantro</p></div></li>
+      <li><span class="num">IV</span><div><h3 class="nombre">Maíz</h3><p class="desc">Tamal de elote tierno, hongos silvestres, mantequilla tostada y epazote</p></div></li>
+      <li><span class="num">V</span><div><h3 class="nombre">Brasa</h3><p class="desc">Costilla de res cocinada doce horas, chile colorado, calabaza y cebolla tatemada</p></div></li>
+      <li><span class="num">VI</span><div><h3 class="nombre">Pausa</h3><p class="desc">Sorbete de membrillo y romero</p></div></li>
+      <li><span class="num">VII</span><div><h3 class="nombre">Sereno</h3><p class="desc">Tarta tibia de manzana, helado de queso menonita, piloncillo y nuez</p></div></li>
+      </ol>
+      <div class="precio">
+        <div class="monto">$1,450</div>
+        <p class="kicker" style="margin-top:10px">Por persona</p>
+        <ul class="maridaje"><li><span>Maridaje de vinos mexicanos</span><span class="p">$890</span></li><li><span>Maridaje sin alcohol</span><span class="p">$490</span></li></ul>
+        <p class="nota">El menú cambia con la temporada. Avísanos de alergias o restricciones al reservar. Precios en pesos mexicanos, IVA incluido.</p>
+      </div>
+    </section>
+    <section id="barra">
+      <p class="kicker" style="text-align:center">Cócteles · Vinos · Digestivos</p>
+      <h2>Barra</h2>
+    <div class="grupo"><h3 class="kicker linea">Cócteles de la casa</h3>
+      <div class="item"><div class="fila"><span class="n">Sereno</span><span class="p">$240</span></div><p class="d">Sotol, manzana asada, romero y limón</p></div>
+      <div class="item"><div class="fila"><span class="n">Escarcha</span><span class="p">$230</span></div><p class="d">Ginebra, pepino, flor de saúco y tónica</p></div>
+      <div class="item"><div class="fila"><span class="n">Huerto viejo</span><span class="p">$260</span></div><p class="d">Whisky, sidra reducida y amargo de nuez</p></div>
+      <div class="item"><div class="fila"><span class="n">Medianoche</span><span class="p">$250</span></div><p class="d">Mezcal, café de olla y cacao</p></div>
+    </div>
+    <div class="grupo"><h3 class="kicker linea">Vinos por copa</h3>
+      <div class="item"><div class="fila"><span class="n">Espumoso</span><span class="p">$210</span></div><p class="d">Querétaro</p></div>
+      <div class="item"><div class="fila"><span class="n">Blanco · Chenin blanc</span><span class="p">$190</span></div><p class="d">Valle de Guadalupe</p></div>
+      <div class="item"><div class="fila"><span class="n">Rosado · Grenache</span><span class="p">$190</span></div><p class="d">Valle de Guadalupe</p></div>
+      <div class="item"><div class="fila"><span class="n">Tinto · Nebbiolo</span><span class="p">$240</span></div><p class="d">Valle de Guadalupe</p></div>
+    </div>
+    <div class="grupo"><h3 class="kicker linea">Sin alcohol</h3>
+      <div class="item"><div class="fila"><span class="n">Jardín</span><span class="p">$120</span></div><p class="d">Manzana verde, albahaca y soda</p></div>
+      <div class="item"><div class="fila"><span class="n">Té frío de la casa</span><span class="p">$95</span></div><p class="d">Jamaica, canela y piloncillo</p></div>
+    </div>
+    <div class="grupo"><h3 class="kicker linea">Digestivos</h3>
+      <div class="item"><div class="fila"><span class="n">Sotol de la sierra</span><span class="p">$160</span></div><p class="d">Servido con naranja y sal de chile</p></div>
+      <div class="item"><div class="fila"><span class="n">Licor de nuez</span><span class="p">$140</span></div><p class="d">Hecho en casa</p></div>
+    </div>
+    </section>
+    <section id="reservar">
+      <img class="sim" src="img/simbolo_claro.svg" alt="" width="66" height="66">
+      <h2>Reservaciones</h2>
+      <p class="sub">Solo con reservación</p>
+      <p class="info">Miércoles a domingo · 19:00 a 23:00</p>
+      <details><summary>Reservar mesa</summary><p>Escríbenos por mensaje directo a @sereno.cocinadetemporada con la fecha, la hora y el número de personas. Te confirmamos tu mesa el mismo día.</p></details>
+    </section>
+  </main>
+  <footer><img src="img/logo_h_claro.svg" alt="Sereno" width="180" height="60"><p>@sereno.cocinadetemporada</p></footer>
+</div>
+<script>
+if(location.hash){const t=document.querySelector(location.hash);if(t){document.documentElement.style.scrollBehavior="auto";t.scrollIntoView();document.documentElement.style.scrollBehavior="";}}
+const links=[...document.querySelectorAll('.tabs a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
